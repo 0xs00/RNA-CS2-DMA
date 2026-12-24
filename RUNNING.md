@@ -10,7 +10,7 @@ leechcore.dll
 FTD3XX.dll
 ```
 
-Get them from [MemProcFS releases](https://github.com/ufrisk/MemProcFS/releases) (grab `vmm.dll` and `leechcore.dll` from the zip) and the [FTDI D3XX driver](https://ftdichip.com/drivers/d3xx-drivers/) (for `FTD3XX.dll`).
+Get `vmm.dll` and `leechcore.dll` from the MemProcFS release zip, and `FTD3XX.dll` from the FTDI D3XX driver.
 
 Without them the log prints `Could not load a library` and aborts.
 

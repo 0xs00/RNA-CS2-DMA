@@ -568,7 +568,7 @@
 - ------------------------------------------------------------ firewall + router (COM, worker thread)
 - drop a stale copy from an earlier session
 - NATUPnP discovers the router asynchronously: the collection is often null on the first calls even when UPnP is on, so retry a few times before calling it off.
-- ------------------------------------------------------------ Cloudflare quick tunnel Works behind any router (UPnP off, CGNAT): cloudflared opens an outbound connection and Cloudflare hands out a public https://\<random\>.trycloudflare.com URL that forwards to 127.0.0.1:22006. No account, nothing opened on the router. The helper is downloaded once from Cloudflare's GitHub releases into %APPDATA%\\DMACS and dies together with CS2 (job object).
+- ------------------------------------------------------------ Cloudflare quick tunnel Works behind any router (UPnP off, CGNAT): cloudflared opens an outbound connection and Cloudflare hands out a public random trycloudflare URL that forwards to 127.0.0.1:22006. No account, nothing opened on the router. The helper is downloaded once from Cloudflare's GitHub releases into %APPDATA%\\DMACS and dies together with CS2 (job object).
 - read end of cloudflared's stdout + stderr
 - Returns the public https URL, or "" when the tunnel could not be opened.
 - cloudflared exited (no internet, blocked...)
@@ -1072,7 +1072,7 @@
 - Cheap pre-check on the first name before reading them all.
 - A correct map gives a body-shaped pose in any stance: head a torso away from the pelvis, hips next to the pelvis, neck next to the head.
 - Copies a model-indexed bone buffer (stride bytes per bone, position first) into BoneID order. BoneIDs the model lacks are left untouched (zero).
-- a2x cs2-dumper, build 14202 (2026-12-24T14:09:15.140419900+00:00), from output. Regen: offsets.hpp / client\_dll.hpp from https://github.com/a2x/cs2-dumper after each CS2 patch. 14201 -\> 14202: dwEntityList, dwWindowWidth, dwWindowHeight moved (a2x dump). Checked in IDA on the installed client.dll: dwPlantedC4, dwSmokeGrenades, dwInfernos, dwSensitivity, gv\_\*, SmokeNext, IdentityStride. NOT verified for 14202 (values carried over): AimPunch\*Cache, AimPunchCacheData, BoneArray, BoneStride, EntityChunks.
+- a2x cs2-dumper, build 14202 (2026-12-24T14:09:15.140419900+00:00), from output. Regen: offsets.hpp / client\_dll.hpp from the a2x cs2-dumper after each CS2 patch. 14201 -\> 14202: dwEntityList, dwWindowWidth, dwWindowHeight moved (a2x dump). Checked in IDA on the installed client.dll: dwPlantedC4, dwSmokeGrenades, dwInfernos, dwSensitivity, gv\_\*, SmokeNext, IdentityStride. NOT verified for 14202 (values carried over): AimPunch\*Cache, AimPunchCacheData, BoneArray, BoneStride, EntityChunks.
 - client.dll
 - C\_PlantedC4 list head, direct object pointer. IDA 14202: 18 xrefs at this address.
 - Intrusive list head. IDA 14202: 11 xrefs (unchanged from 14201).
