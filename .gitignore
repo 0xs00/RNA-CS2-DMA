@@ -1,0 +1,54 @@
+# Build output
+Out/
+lib/
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.aps
+*.cachefile
+
+# Build artifacts
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.iobj
+*.ipdb
+*.pch
+*.res
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+
+# Third-party prebuilt libs (ship separately in Releases)
+DMALibrary/libs/*.lib
+DMALibrary/libs/*.dll
+
+# Large binary assets (ship in GitHub Releases, not in git)
+*.dmcol
+renderer_global_h80.bin
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Configs written at runtime
+configs/
