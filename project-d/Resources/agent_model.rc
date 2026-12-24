@@ -1,0 +1,4 @@
+// RNA menu preview models (CHM2). 101: CT agent, USP-S idle. 102: T agent (Phoenix), AK-47 idle.
+101 RCDATA "model\\agent_model.bin"
+102 RCDATA "model\\agent_model_t.bin"
+
